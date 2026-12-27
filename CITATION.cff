@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: If you use this research implementation, please cite the article in preferred-citation.
+title: SIRACLE spectrum sensing benchmark
+type: software
+license: MIT
+repository-code: https://github.com/jatin2088/SIRACLE-Spectrum-Sensing
+date-released: 2026-12-27
+version: 1.0.0
+authors:
+  - family-names: Gupta
+    given-names: Jatin
+  - family-names: Saini
+    given-names: Vandana
+  - family-names: Agarwal
+    given-names: Ambuj Kumar
+preferred-citation:
+  type: article
+  title: "SIRACLE: Scale-invariant reference-assisted conditional likelihood E-processes for anytime-valid spectrum sensing"
+  authors:
+    - family-names: Gupta
+      given-names: Jatin
+    - family-names: Saini
+      given-names: Vandana
+    - family-names: Agarwal
+      given-names: Ambuj Kumar
+  journal: Physical Communication
+  year: 2027
+  volume: 82
+  notes: 'Article 103539'
+  doi: 10.1016/j.phycom.2026.103539
